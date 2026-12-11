@@ -10,3 +10,8 @@ the finished version ^
 v1&v2:
 ![image](dev-log-2/iris-first-iteration.png)
 ![image](dev-log-2/iris-8-geared-finished.png)
+
+## BOM
+
+|Name | Qty | Price |
+|printing costs|1|$1.03|
