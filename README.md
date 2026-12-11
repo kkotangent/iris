@@ -14,4 +14,5 @@ v1&v2:
 ## BOM
 
 |Name | Qty | Price |
+|---|---|---|
 |printing costs|1|$1.03|
